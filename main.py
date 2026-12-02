@@ -120,7 +120,8 @@ class App:
                     ft.Text(f"{WORKOUTS[key]['minutes']} min", color=LIME),
                 ]),
             ))
-        return [hero, stats, ft.Text(t("today"), size=20, weight=ft.FontWeight.BOLD), *cards]
+        logo = ft.Image(src="icon.png", width=120, height=120, fit=ft.ImageFit.CONTAIN)
+        return [logo, hero, stats, ft.Text(t("today"), size=20, weight=ft.FontWeight.BOLD), *cards]
 
     def open_workout(self, key):
         self.workout = key
